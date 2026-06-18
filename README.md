@@ -4,11 +4,11 @@ A modern, responsive, and conversion-focused workshop landing page built using *
 
 ## 🚀 Live Demo
 
-🔗 Live Demo: [Add Deployment Link Here]
+🔗 Live Demo: [https://robo-ai-kappa.vercel.app/]
 
 ## 📂 GitHub Repository
 
-🔗 Repository: [Add GitHub Repository Link Here]
+🔗 Repository: [https://github.com/UtkarshUpadhyay31/RoboAI]
 
 ---
 
